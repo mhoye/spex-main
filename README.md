@@ -35,9 +35,9 @@ Rule](https://en.wikipedia.org/wiki/Greenspun's_tenth_rule), that
 hoc, informally-specified, bug-ridden, slow implementation of half
 of Common Lisp" - when Zakaria introduced his work.
 
-In terms of the platonic ideal shapes and structures of computer science
-the state machines, functional approaches, databases, and so on, these
-two ideas resonate.
+In terms of what we might call the Platonic ideal shapes and structures 
+of computer science the state machines, functional approaches, databases, 
+and so on, these two ideas resonate.
 
 Should Carmack's idea that if you're almost there consider going
 all the way be elevated to a general principle? If something is most
@@ -45,7 +45,7 @@ of the way to Being A Thing, then should we as a matter of good
 practice try to get it all the way to Being That Thing so that
 we can leverage of all the research theory and benefits of That Thing?
 
-And what if every sufficently complex data format is effectively 
+And what if every sufficiently complex data format is effectively 
 an informally specified, bug-ridden, slow implementation of half of
 a database? 
 
@@ -57,7 +57,7 @@ I think we can start answering that question by asking, what else
 do we have lying around next to our executables that's also almost 
 a database?
 
-The answer is: a lot.
+The answer is "a lot".
 
 If your data format is both an executable and a database, installers
 barely exist; they're reduced to a download and a symlink. Entire 
@@ -65,7 +65,8 @@ toolchains become a small set of legible transactions. Strip(), like
 so many of the tools we use to inspect or modify binaries, stops 
 is reduced from a multi-thousand-line exercise in processing hexadecimal
 and turns into a single easily understood transaction. We can flatten 
-the MxN arch/distro problem with per-arch binaries and per-distro packaging manifests built in, after compilation, the build step becomes transaction
+the MxN arch/distro problem with per-arch binaries and per-distro packaging 
+manifests built in, after compilation, the build step becomes transaction
 that's not just easy to read and understand but trivial to audit. 
 
 ```console
